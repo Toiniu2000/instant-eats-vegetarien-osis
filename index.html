@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Instant Eats - Toast à l'Avocat et Œuf Mollet</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial Rounded MT Bold','Helvetica Neue',sans-serif;
+    background: #FFEEE9;
+    color: #2D1C1C;
+    padding: 10vh 8vw;
+    line-height: 1.8;
+  }
+  .title {
+    font-size: 3.2em;
+    color: #34C88A;
+    font-weight: bold;
+    text-shadow: 0 0 12px #b4f5dd;
+    margin-bottom: 5vh;
+  }
+  .platforms {
+    font-size: 1.2em;
+    color: #34C88A;
+    margin-bottom: 10vh;
+  }
+  .platforms a {
+    color: #34C88A;
+    text-decoration: none;
+    margin: 0 0.5em;
+  }
+  .card {
+    background: #FFF3F1;
+    border-radius: 40px;
+    padding: 8vh 6vw;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  }
+  .section, .step {
+    margin-bottom: 6vh;
+    font-size: 1.25em;
+  }
+  .highlight {
+    background: #FFE0D6;
+    border-left: 8px solid #34C88A;
+    padding: 3vh 4vw;
+    border-radius: 30px;
+    margin-bottom: 6vh;
+    font-size: 1.1em;
+  }
+  b {
+    color: #4B2F2F;
+  }
+  ul.ingredients {
+    margin: 2vh 0 6vh 2vw;
+    font-size: 1.2em;
+    color: #3B2C2C;
+  }
+  ul.ingredients li {
+    margin-bottom: 0.8em;
+  }
+  .quiz {
+    background: #D6FFE0;
+    border-left: 8px solid #34C88A;
+    padding: 3vh 4vw;
+    border-radius: 30px;
+    font-size: 1.2em;
+  }
+  .quiz button {
+    margin-top: 1em;
+    padding: 0.5em 1em;
+    border-radius: 12px;
+    border: none;
+    background: #34C88A;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+  }
+  .result {
+    margin-top: 1em;
+    font-weight: bold;
+    font-size: 1.2em;
+  }
+  @media (max-width:768px) {
+    .title { font-size: 2.4em; margin-bottom: 5vh; }
+    .card { padding: 6vh 4vw; }
+    .section, .step, .highlight { font-size: 1.2em; margin-bottom: 5vh; }
+    ul.ingredients { font-size: 1.1em; }
+    .quiz { font-size: 1.1em; }
+  }
+</style>
+</head>
+<body>
+  <div class="title">🥑 Toast à l'Avocat et Œuf Mollet</div>
+  <div class="platforms">
+    Disponible sur 
+    <a href="https://www.tiktok.com/" target="_blank">TikTok</a> • 
+    <a href="https://www.instagram.com/" target="_blank">Instagram</a> • 
+    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+  </div>
+  <div class="card">
+    <div class="section"><b>Temps :</b> 15 min | <b>Style :</b> Trend TikTok | <b>Difficulté :</b> Facile | <b>Budget :</b> 💸</div>
+    <div class="section"><b>Ingrédients :</b>
+      <ul class="ingredients">
+        <li>2 tranches de pain complet</li>
+        <li>1 avocat bien mûr</li>
+        <li>2 œufs</li>
+        <li>1 c. à café de jus de citron</li>
+        <li>Sel, poivre, piment doux</li>
+        <li>Quelques feuilles de coriandre pour la déco</li>
+      </ul>
+    </div>
+
+    <div class="highlight"><b>Astuce TikTok :</b> Le secret d’un œuf mollet parfait est de le plonger 6 minutes dans l’eau frémissante et ensuite le refroidir directement dans de l’eau glacée.</div>
+
+    <div class="step"><b>Étape 1 :</b> Toastez vos tranches de pain jusqu’à obtenir un léger brun doré. Plus croustillant, mieux c’est pour le contraste avec l’avocat.</div>
+    <div class="step"><b>Étape 2 :</b> Écrasez l’avocat avec le jus de citron, une pincée de sel et un peu de poivre. Étalez-le généreusement sur les toasts encore chauds.</div>
+    <div class="step"><b>Étape 3 :</b> Plongez les œufs 6 minutes dans l’eau frémissante, puis refroidissez-les rapidement dans de l’eau glacée. Écalez délicatement et coupez en deux.</div>
+    <div class="step"><b>Étape 4 :</b> Disposez les œufs sur les toasts, saupoudrez de piment doux et ajoutez quelques feuilles de coriandre.</div>
+
+    <div class="quiz">
+      <b>Quiz rapide :</b> Combien de minutes faut-il pour un œuf mollet parfait ?
+      <div>
+        <button onclick="document.getElementById('result').innerText='Correct ! 6 minutes exactement.'">4 min</button>
+        <button onclick="document.getElementById('result').innerText='Correct ! 6 minutes exactement.'">6 min</button>
+        <button onclick="document.getElementById('result').innerText='Faux ! Réessaye, c’est plus long.'">8 min</button>
+      </div>
+      <div id="result" class="result"></div>
+    </div>
+
+  </div>
+</body>
+</html>
